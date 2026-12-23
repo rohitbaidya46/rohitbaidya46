@@ -39,24 +39,17 @@ I&#39;m a blockchain developer based in [City, State], India. I design and build
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://nsexchange.com">NS Exchange</a></h3>
       <p>A next-gen Indian centralized crypto exchange: spot, swap, sell to bank and P2P, built with FIU-IND compliance in mind.</p>
       <a href="https://nsexchange.com">nsexchange.com</a> · <a href="https://github.com/rohitbaidya46/nsexchange.com">Code</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://yomofamily.com">Yomo Family</a></h3>
       <p>A social crypto trading app.</p>
       <a href="https://yomofamily.com">yomofamily.com</a> · <a href="https://github.com/rohitbaidya46/yomofamily-website">Code</a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/rohitbaidya46/globalnftlegend">Global NFT Legend</a></h3>
-      <p>[One line on what Global NFT Legend does.]</p>
-      <a href="https://github.com/rohitbaidya46/globalnftlegend">Code</a>
-    </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/rohitbaidya46/nuvsera-website">Nuvsera</a></h3>
       <p>The company website for Nuvsera Technology, the team behind NS Exchange.</p>
       <a href="https://github.com/rohitbaidya46/nuvsera-website">Code</a>
