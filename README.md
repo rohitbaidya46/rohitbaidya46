@@ -11,7 +11,7 @@
 
 <table>
   <tr>
-    <td align="center" width="180"><h3>4</h3><sub>Products in my portfolio</sub></td>
+    <td align="center" width="180"><h3>3</h3><sub>Products in my portfolio</sub></td>
     <td align="center" width="180"><h3>[X]+</h3><sub>Years building</sub></td>
     <td align="center" width="180"><h3>[X]</h3><sub>Smart contracts shipped</sub></td>
     <td align="center" width="180"><h3>[X]</h3><sub>Users served</sub></td>
