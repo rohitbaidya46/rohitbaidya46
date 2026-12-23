@@ -12,9 +12,6 @@
 <table>
   <tr>
     <td align="center" width="180"><h3>3</h3><sub>Products in my portfolio</sub></td>
-    <td align="center" width="180"><h3>[X]+</h3><sub>Years building</sub></td>
-    <td align="center" width="180"><h3>[X]</h3><sub>Smart contracts shipped</sub></td>
-    <td align="center" width="180"><h3>[X]</h3><sub>Users served</sub></td>
   </tr>
 </table>
 
@@ -27,7 +24,7 @@
 
 ## What I do
 
-I&#39;m a blockchain developer based in [City, State], India. I design and build the systems behind crypto products: the smart contracts, the trading and wallet back ends, and the web and mobile apps people actually use. My current focus is NS Exchange.
+I&#39;m a blockchain developer based in India. I design and build the systems behind crypto products: the smart contracts, the trading and wallet back ends, and the web and mobile apps people actually use. My current focus is NS Exchange.
 
 - **Smart contract development**: tokens, NFTs, staking and DeFi logic in Solidity, tested and reviewed before deployment.
 - **Crypto exchange engineering**: order books, matching, market data and the APIs around them.
